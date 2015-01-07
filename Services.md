@@ -54,7 +54,7 @@ These interfaces are called 'behaviors'. Behaviors can be splitted into two grou
 
 Each behavior is composed from contract (= interface that is implemented by the handler) and implementation (= class that implements `IBehavior<T>` where T is the contract). There can also be behavior which contract is not defined by the interface, contract can be almost everything (attribute or even nothing). 
 
-### Transforming (service class)handler into `IRequestHandler`
+### Transforming (service class)handler into IRequestHandler
 
 In WebStack, everything that can be executed from HTTP request implements `IRequestHandler`. Services design hides this away using composition. Service class handler is wrapped using of provided 'pipeline' implementations (name pipeline is used because behavior channel works like a pipeline). 
 

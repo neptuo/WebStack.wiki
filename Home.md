@@ -1,3 +1,3 @@
 Some tutorials and design ideas description...
 
-[[WebStack.Services|WebStack.Services]]
+[[WebStack.Services|Services]]

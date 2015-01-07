@@ -4,8 +4,10 @@ Let start with examples...
 At first, we need the execute method, so the Services module will know what to call on the class.
 
 ```C#
-public class HelloWorldHandler : IGet {
-    public void Execute() {
+public class HelloWorldHandler : IGet 
+{
+    public void Execute() 
+    {
         // Process request and provide response...
     }
 }

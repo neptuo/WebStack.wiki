@@ -41,7 +41,7 @@ public class HelloHandler : IGet, IWithOutput<string>, IForInput<string>
 
     public void Execute() 
     {
-        Output = String.Format("Hello, "{0}!", Input);
+        Output = String.Format("Hello, {0}!", Input);
     }
 }
 ```

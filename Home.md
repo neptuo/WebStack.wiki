@@ -1,10 +1,3 @@
-Some tutorials and design ideas description...
-
-* [[WebStack.Services|Services]]
-* [[WebStack.Routing|Routing]]
-
-# WebStack
-
 Request handler (represented by the interface `IRequestHandler`) defines single method for handling HTTP request and providing HTTP response. This method has the following signature:
 
 ```C#

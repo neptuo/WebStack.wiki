@@ -1,6 +1,6 @@
 Simple request processing pipeline is described at wiki Home page, this sample describes pipeline for complex application with standart UI and API services.
 
-As in the simple example, every pipeline should start with root `ExceptionRequestHandler`. Here we can define application global error pages. This handler should work as backup for other exception handlers, more specific to the HTTP request structures.
+As in the simple example, every pipeline should start with root `ExceptionRequestHandler`. Here we can define application global error pages and exception handling.
 
 Under root handler, there should by `RoutingRequestHandler` with three handler:
 
